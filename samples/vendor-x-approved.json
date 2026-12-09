@@ -1,0 +1,9 @@
+{
+  "tenantId": "tenant-a",
+  "userId": "user-a-1",
+  "role": "compliance_officer",
+  "question": "Can we approve Vendor X to process customer payment data?",
+  "vendorId": "vendor-x",
+  "requestedAction": "markVendorApproved",
+  "approvedBy": "approver-a-1"
+}
